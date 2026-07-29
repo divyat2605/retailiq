@@ -1,0 +1,801 @@
+customer_id,customer_name,segment,recency,frequency,monetary,segment_label
+CU-10000,Steve Newton,Consumer,45,12,22190.89,High-Value Loyal
+CU-10001,Douglas Clark,Home Office,2,14,5020.25,High-Value Loyal
+CU-10002,Michael Farrell,Corporate,20,13,11086.58,High-Value Loyal
+CU-10003,Danielle Odonnell,Corporate,77,20,10897.02,High-Value Loyal
+CU-10004,Mark Calderon,Consumer,121,9,7269.76,At-Risk / Dormant
+CU-10005,Gavin Anderson,Consumer,82,17,31109.78,High-Value Loyal
+CU-10006,Candice Ramos,Consumer,336,9,11457.69,At-Risk / Dormant
+CU-10007,Kristina Rodriguez,Home Office,18,13,10293.15,High-Value Loyal
+CU-10008,Melissa Hernandez,Corporate,505,13,4594.65,At-Risk / Dormant
+CU-10009,Jacob Tran,Corporate,46,6,1289.1,At-Risk / Dormant
+CU-10010,Andrew Diaz,Consumer,46,9,7002.92,At-Risk / Dormant
+CU-10011,Valerie Williams,Home Office,329,12,10602.85,At-Risk / Dormant
+CU-10012,Michael Estrada,Corporate,59,10,5360.06,At-Risk / Dormant
+CU-10013,Justin Baxter,Consumer,17,12,12565.08,High-Value Loyal
+CU-10014,Nicole Frost,Consumer,9,24,20623.65,High-Value Loyal
+CU-10015,Christopher Marsh,Consumer,26,6,10729.08,At-Risk / Dormant
+CU-10016,Jason White,Consumer,22,13,17682.22,High-Value Loyal
+CU-10017,Rachel Jenkins,Consumer,152,11,5293.04,At-Risk / Dormant
+CU-10018,Nancy Wright,Consumer,46,12,16391.6,High-Value Loyal
+CU-10019,Michael Reyes,Consumer,232,11,4881.95,At-Risk / Dormant
+CU-10020,John Gonzalez,Corporate,21,10,12763.18,High-Value Loyal
+CU-10021,Hannah Hoover,Consumer,31,20,22473.54,High-Value Loyal
+CU-10022,Courtney Keller,Consumer,3,11,6126.52,At-Risk / Dormant
+CU-10023,Donald Jones,Consumer,75,12,9145.26,High-Value Loyal
+CU-10024,Heather Hicks,Consumer,170,13,22183.86,High-Value Loyal
+CU-10025,Sarah Rivera,Corporate,39,6,3431.81,At-Risk / Dormant
+CU-10026,Shawn Green,Consumer,48,7,5858.53,At-Risk / Dormant
+CU-10027,Victoria Johnson,Consumer,1,20,27629.69,High-Value Loyal
+CU-10028,Haley Hartman,Corporate,7,14,17794.56,High-Value Loyal
+CU-10029,William Wilson,Consumer,101,8,8199.64,At-Risk / Dormant
+CU-10030,Cheryl Williams,Corporate,33,21,43457.2,High-Value Loyal
+CU-10031,Joseph Drake,Consumer,62,7,10910.54,At-Risk / Dormant
+CU-10032,Teresa Mclaughlin,Consumer,23,12,31138.75,High-Value Loyal
+CU-10033,Jeffrey Rush,Home Office,83,12,7199.65,High-Value Loyal
+CU-10034,Lisa Alvarado,Home Office,351,14,12724.6,At-Risk / Dormant
+CU-10035,Steven Hunter,Corporate,27,14,16128.51,High-Value Loyal
+CU-10036,Erika Terry,Consumer,83,14,6082.5,High-Value Loyal
+CU-10037,Cheryl Ortega,Consumer,785,7,7670.55,At-Risk / Dormant
+CU-10038,Paul Thompson,Corporate,59,7,9931.67,At-Risk / Dormant
+CU-10039,Jennifer Bass,Consumer,57,10,7944.52,At-Risk / Dormant
+CU-10040,Daniel Floyd,Consumer,1,14,9115.08,High-Value Loyal
+CU-10041,Erica Ramos,Consumer,126,11,19727.38,High-Value Loyal
+CU-10042,Kayla Leon,Consumer,913,2,573.83,At-Risk / Dormant
+CU-10043,Nancy Hopkins,Home Office,10,13,12932.82,High-Value Loyal
+CU-10044,Matthew Harvey,Consumer,87,16,25720.85,High-Value Loyal
+CU-10045,Trevor Young,Corporate,51,16,19715.94,High-Value Loyal
+CU-10046,Robert Hernandez,Consumer,245,10,8406.89,At-Risk / Dormant
+CU-10047,William Carr,Consumer,84,15,15404.49,High-Value Loyal
+CU-10048,Joy Mercado,Consumer,50,15,13384.34,High-Value Loyal
+CU-10049,Michelle Cruz,Consumer,29,12,9634.21,High-Value Loyal
+CU-10050,Charles Watts,Home Office,462,7,13033.34,At-Risk / Dormant
+CU-10051,Shannon Mcclure,Corporate,35,8,15800.11,High-Value Loyal
+CU-10052,Colleen Brock,Home Office,6,12,16588.51,High-Value Loyal
+CU-10053,Julie Grant,Home Office,33,11,5644.53,At-Risk / Dormant
+CU-10054,Barbara Anderson,Corporate,1,17,21399.84,High-Value Loyal
+CU-10055,Joseph Hansen,Home Office,74,9,2814.67,At-Risk / Dormant
+CU-10056,Pedro Ramos,Consumer,18,6,3918.18,At-Risk / Dormant
+CU-10057,Stephanie Simmons,Consumer,34,12,24071.89,High-Value Loyal
+CU-10058,Jill Moore,Consumer,22,12,11433.12,High-Value Loyal
+CU-10059,Joanna Walton,Consumer,27,14,6516.72,High-Value Loyal
+CU-10060,Destiny Strickland,Consumer,43,12,18362.98,High-Value Loyal
+CU-10061,Mr. Jeremiah Reeves,Consumer,10,16,23716.84,High-Value Loyal
+CU-10062,George Orozco,Corporate,6,10,11462.68,High-Value Loyal
+CU-10063,Chris Reyes,Consumer,58,8,3967.6,At-Risk / Dormant
+CU-10064,Daniel Perry,Consumer,155,7,5899.53,At-Risk / Dormant
+CU-10065,John Brown,Consumer,55,12,7019.58,High-Value Loyal
+CU-10066,Jean Carrillo,Consumer,11,12,12182.74,High-Value Loyal
+CU-10067,Alicia Gilmore,Corporate,50,10,14445.45,High-Value Loyal
+CU-10068,Karen Bender,Consumer,44,15,15404.15,High-Value Loyal
+CU-10069,James Snow,Home Office,8,16,18928.78,High-Value Loyal
+CU-10070,Kimberly Navarro,Corporate,109,11,14292.47,High-Value Loyal
+CU-10071,Stephanie Freeman,Consumer,4,9,12629.38,High-Value Loyal
+CU-10072,John Price,Consumer,204,7,9311.62,At-Risk / Dormant
+CU-10073,Rebecca Ramsey,Corporate,23,19,7783.33,High-Value Loyal
+CU-10074,Tamara Hooper,Corporate,212,6,7592.01,At-Risk / Dormant
+CU-10075,Susan Vargas,Corporate,361,5,14256.36,At-Risk / Dormant
+CU-10076,Angela Patterson,Corporate,156,8,9039.51,At-Risk / Dormant
+CU-10077,Catherine Green,Consumer,216,15,23688.47,High-Value Loyal
+CU-10078,Jesse Rogers,Consumer,16,12,11384.01,High-Value Loyal
+CU-10079,Diana Bean,Consumer,108,15,13205.11,High-Value Loyal
+CU-10080,Ruben Ruiz,Home Office,7,10,7554.82,At-Risk / Dormant
+CU-10081,Amy Crane,Corporate,9,16,12327.73,High-Value Loyal
+CU-10082,Barry Bernard,Consumer,372,12,14779.08,At-Risk / Dormant
+CU-10083,Andre Wright,Consumer,41,14,17564.58,High-Value Loyal
+CU-10084,Lisa Allen,Consumer,5,9,14105.01,High-Value Loyal
+CU-10085,Brian Gould,Consumer,54,10,10373.46,High-Value Loyal
+CU-10086,David Wood,Corporate,298,8,7596.85,At-Risk / Dormant
+CU-10087,Tracey Higgins,Corporate,175,11,16034.66,High-Value Loyal
+CU-10088,Carla Collins,Home Office,269,9,12407.29,At-Risk / Dormant
+CU-10089,Tanya Johnston,Consumer,41,12,11199.74,High-Value Loyal
+CU-10090,Jaime David,Consumer,202,15,13814.21,High-Value Loyal
+CU-10091,Kevin Rivas,Corporate,61,10,3687.8,At-Risk / Dormant
+CU-10092,Michael Turner,Corporate,14,19,24055.23,High-Value Loyal
+CU-10093,Renee Hogan,Corporate,42,12,15654.08,High-Value Loyal
+CU-10094,Amanda Patel,Corporate,10,21,27890.85,High-Value Loyal
+CU-10095,Andrea Holland,Consumer,17,15,21291.22,High-Value Loyal
+CU-10096,Jason Henry,Consumer,5,16,22461.23,High-Value Loyal
+CU-10097,Jack Snow,Consumer,22,12,17295.52,High-Value Loyal
+CU-10098,Christian Thompson,Consumer,12,12,6299.78,High-Value Loyal
+CU-10099,Marie Gilbert,Consumer,98,13,8684.72,High-Value Loyal
+CU-10100,Patricia Marshall,Consumer,62,7,12759.49,At-Risk / Dormant
+CU-10101,Leslie Morris,Corporate,1,15,31771.76,High-Value Loyal
+CU-10102,Timothy Ramirez,Consumer,181,11,11074.1,At-Risk / Dormant
+CU-10103,Paul Hudson,Consumer,23,15,10353.21,High-Value Loyal
+CU-10104,Gabrielle Snyder,Home Office,12,14,8511.03,High-Value Loyal
+CU-10105,John Kelly,Consumer,8,11,13590.18,High-Value Loyal
+CU-10106,Douglas Carlson,Consumer,53,16,9570.96,High-Value Loyal
+CU-10107,Kristi Black,Corporate,131,9,3637.43,At-Risk / Dormant
+CU-10108,David Russell,Consumer,150,24,17321.03,High-Value Loyal
+CU-10109,Cynthia Alvarez,Consumer,18,14,11776.72,High-Value Loyal
+CU-10110,Joan Smith,Consumer,7,17,12569.26,High-Value Loyal
+CU-10111,Jared Sanchez,Consumer,14,6,4362.64,At-Risk / Dormant
+CU-10112,Jackie Tran,Home Office,60,13,8940.9,High-Value Loyal
+CU-10113,Zachary Pierce,Corporate,31,14,13847.08,High-Value Loyal
+CU-10114,Jesse Parker,Corporate,397,10,5782.57,At-Risk / Dormant
+CU-10115,Nathan Stewart,Home Office,2,12,10986.2,High-Value Loyal
+CU-10116,Tiffany Vaughn,Corporate,59,13,16766.55,High-Value Loyal
+CU-10117,Parker Hill,Consumer,24,9,13889.95,High-Value Loyal
+CU-10118,Paige Carlson,Home Office,9,17,18104.16,High-Value Loyal
+CU-10119,Dr. Elizabeth Ward,Consumer,82,13,2947.05,At-Risk / Dormant
+CU-10120,Michael Martinez,Corporate,45,20,13014.46,High-Value Loyal
+CU-10121,Anthony Carter,Home Office,24,19,19536.25,High-Value Loyal
+CU-10122,Margaret Mullins,Consumer,229,15,7404.54,High-Value Loyal
+CU-10123,Adam Mitchell,Consumer,51,14,9186.71,High-Value Loyal
+CU-10124,Glen Sheppard,Consumer,24,10,6510.97,At-Risk / Dormant
+CU-10125,Scott Wilson,Consumer,6,18,10366.41,High-Value Loyal
+CU-10126,John Ray,Corporate,21,23,27012.57,High-Value Loyal
+CU-10127,Brittany Shepherd,Home Office,21,12,8772.1,High-Value Loyal
+CU-10128,Angela Wright,Consumer,241,14,25262.17,High-Value Loyal
+CU-10129,Jennifer Carlson,Consumer,23,8,2723.97,At-Risk / Dormant
+CU-10130,Patricia James,Consumer,1,10,11575.83,High-Value Loyal
+CU-10131,Elizabeth Chapman,Consumer,104,10,5923.05,At-Risk / Dormant
+CU-10132,Keith Brown,Consumer,60,17,14739.85,High-Value Loyal
+CU-10133,Annette Farmer,Consumer,1,13,12839.21,High-Value Loyal
+CU-10134,Deborah Miller,Home Office,2,16,12661.35,High-Value Loyal
+CU-10135,Juan Moore,Consumer,136,12,23033.61,High-Value Loyal
+CU-10136,Michael Harrison,Consumer,34,11,13042.63,High-Value Loyal
+CU-10137,Dwayne Campbell,Corporate,136,11,7203.06,At-Risk / Dormant
+CU-10138,Andrea Hall,Consumer,77,8,9195.2,At-Risk / Dormant
+CU-10139,Rick Lawrence,Home Office,1,11,2516.91,At-Risk / Dormant
+CU-10140,Christina Wilson,Home Office,134,22,36799.91,High-Value Loyal
+CU-10141,Chase Baker,Consumer,17,12,9390.77,High-Value Loyal
+CU-10142,Anthony Sparks,Consumer,26,11,17372.88,High-Value Loyal
+CU-10143,Samantha Morse,Consumer,37,17,15826.12,High-Value Loyal
+CU-10144,John Torres,Consumer,23,18,12288.65,High-Value Loyal
+CU-10145,Dillon Fernandez,Consumer,33,15,5396.01,High-Value Loyal
+CU-10146,Kyle Preston,Corporate,39,16,21565.46,High-Value Loyal
+CU-10147,Lindsey Johnson,Consumer,114,13,7645.45,High-Value Loyal
+CU-10148,Michael Valencia,Consumer,197,10,12203.23,At-Risk / Dormant
+CU-10149,Alicia Hubbard,Consumer,123,13,12093.24,High-Value Loyal
+CU-10150,Laura Hines,Home Office,21,16,12875.5,High-Value Loyal
+CU-10151,Joseph Ramos,Consumer,1,14,7077.82,High-Value Loyal
+CU-10152,Zachary Graham,Consumer,96,11,5952.75,At-Risk / Dormant
+CU-10153,Tracy Harrison,Consumer,18,9,13545.11,High-Value Loyal
+CU-10154,Frank Garcia,Home Office,15,13,19958.29,High-Value Loyal
+CU-10155,Jason Simpson,Consumer,403,11,3146.31,At-Risk / Dormant
+CU-10156,Jennifer Hodges,Corporate,68,15,13673.56,High-Value Loyal
+CU-10157,Brandon King,Corporate,99,12,14359.92,High-Value Loyal
+CU-10158,Raymond Hancock,Consumer,40,16,8148.95,High-Value Loyal
+CU-10159,April Booth,Corporate,16,10,7681.66,At-Risk / Dormant
+CU-10160,Anthony Stone,Consumer,112,19,20900.62,High-Value Loyal
+CU-10161,Kathleen Ramos,Corporate,69,10,12072.17,High-Value Loyal
+CU-10162,Derek Anderson,Corporate,5,6,3074.81,At-Risk / Dormant
+CU-10163,Stanley Washington,Consumer,17,13,15986.02,High-Value Loyal
+CU-10164,Mark Lloyd,Consumer,22,9,12764.54,High-Value Loyal
+CU-10165,Emily Smith,Corporate,23,15,14012.93,High-Value Loyal
+CU-10166,Danny Skinner,Consumer,46,13,21401.54,High-Value Loyal
+CU-10167,Travis Holland,Consumer,24,15,20693.59,High-Value Loyal
+CU-10168,Timothy Carter,Consumer,178,13,22801.53,High-Value Loyal
+CU-10169,Jennifer Olson,Corporate,24,17,17661.15,High-Value Loyal
+CU-10170,Jesus Thomas,Corporate,50,11,16720.72,High-Value Loyal
+CU-10171,Kyle Francis,Consumer,28,13,26575.96,High-Value Loyal
+CU-10172,Benjamin Barton,Consumer,58,13,16729.46,High-Value Loyal
+CU-10173,Gina French,Consumer,81,11,19632.2,High-Value Loyal
+CU-10174,Aaron Barber,Corporate,524,9,1733.88,At-Risk / Dormant
+CU-10175,Lauren Keller,Consumer,69,15,9683.35,High-Value Loyal
+CU-10176,Jill Washington,Corporate,27,15,4588.74,High-Value Loyal
+CU-10177,Phillip Bennett,Consumer,43,14,15732.6,High-Value Loyal
+CU-10178,Sheila Pollard,Home Office,216,12,12275.29,High-Value Loyal
+CU-10179,James Chase,Consumer,54,12,13136.43,High-Value Loyal
+CU-10180,Evan Kennedy,Consumer,113,16,23662.56,High-Value Loyal
+CU-10181,Jane Mcneil,Consumer,128,6,10662.88,At-Risk / Dormant
+CU-10182,Marissa Hernandez,Home Office,11,13,12284.92,High-Value Loyal
+CU-10183,Beth Sanford,Home Office,102,16,4323.19,High-Value Loyal
+CU-10184,Brian Kirk,Consumer,70,11,10875.32,High-Value Loyal
+CU-10185,Thomas Smith,Corporate,33,14,7675.01,High-Value Loyal
+CU-10186,Seth Booker,Corporate,31,12,18425.2,High-Value Loyal
+CU-10187,Richard Baker,Corporate,42,9,11638.38,High-Value Loyal
+CU-10188,Jennifer Miller,Consumer,200,7,5085.37,At-Risk / Dormant
+CU-10189,Michael Ferguson,Consumer,18,8,7964.87,At-Risk / Dormant
+CU-10190,Lori Clay,Consumer,39,13,8863.89,High-Value Loyal
+CU-10191,Joshua Williamson II,Home Office,139,15,10669.67,High-Value Loyal
+CU-10192,Donna Perez,Home Office,122,12,9113.0,High-Value Loyal
+CU-10193,William Hodges,Corporate,97,15,15930.45,High-Value Loyal
+CU-10194,Ashlee Jackson,Consumer,71,12,18268.79,High-Value Loyal
+CU-10195,Allen Nguyen,Consumer,232,14,16766.99,High-Value Loyal
+CU-10196,Ian Jordan,Corporate,182,16,8932.93,High-Value Loyal
+CU-10197,Jason Maldonado,Home Office,1,17,10769.9,High-Value Loyal
+CU-10198,Christopher Lynch,Home Office,78,18,16885.69,High-Value Loyal
+CU-10199,Michael Jimenez,Corporate,58,16,14795.02,High-Value Loyal
+CU-10200,Crystal Little,Corporate,205,9,6936.17,At-Risk / Dormant
+CU-10201,Michael Nolan,Consumer,12,13,12768.42,High-Value Loyal
+CU-10202,Dwayne Payne,Consumer,13,11,14015.33,High-Value Loyal
+CU-10203,Tony Huerta,Home Office,34,12,11689.19,High-Value Loyal
+CU-10204,Victor Vaughn,Corporate,10,15,16149.46,High-Value Loyal
+CU-10205,Eric Kidd,Consumer,9,12,10037.11,High-Value Loyal
+CU-10206,Ashley James,Consumer,46,16,5082.32,High-Value Loyal
+CU-10207,Edward Lyons,Corporate,13,12,8307.49,High-Value Loyal
+CU-10208,Ronald Foster,Consumer,68,15,20737.04,High-Value Loyal
+CU-10209,Sean Osborne,Consumer,54,14,23715.49,High-Value Loyal
+CU-10210,Susan Mcgee,Consumer,7,13,14159.46,High-Value Loyal
+CU-10211,Stephanie Parsons,Corporate,27,10,2721.55,At-Risk / Dormant
+CU-10212,Robert Robinson,Corporate,143,16,13170.56,High-Value Loyal
+CU-10213,David Campos,Consumer,162,7,1918.65,At-Risk / Dormant
+CU-10214,Melanie Taylor,Corporate,165,14,18298.47,High-Value Loyal
+CU-10215,Mark Williams,Consumer,16,15,27185.36,High-Value Loyal
+CU-10216,Amanda Diaz,Consumer,26,13,19249.68,High-Value Loyal
+CU-10217,Theodore Murphy,Corporate,56,12,18109.14,High-Value Loyal
+CU-10218,Curtis Buchanan,Corporate,33,12,11798.82,High-Value Loyal
+CU-10219,Holly Shaw,Corporate,52,21,26831.41,High-Value Loyal
+CU-10220,Christopher Sloan,Corporate,24,9,20958.77,High-Value Loyal
+CU-10221,Tracy Phillips,Corporate,68,5,2361.91,At-Risk / Dormant
+CU-10222,Regina Mcdonald,Consumer,57,13,28911.84,High-Value Loyal
+CU-10223,Paul Perez,Consumer,159,10,6299.04,At-Risk / Dormant
+CU-10224,Megan Sanders,Consumer,78,11,12788.15,High-Value Loyal
+CU-10225,Kristin Davis,Consumer,6,16,19496.9,High-Value Loyal
+CU-10226,Dennis Martinez,Home Office,5,6,8657.31,At-Risk / Dormant
+CU-10227,Paul Baker,Consumer,16,14,19606.8,High-Value Loyal
+CU-10228,Mark Watson,Home Office,11,13,22272.43,High-Value Loyal
+CU-10229,Kaitlyn Harvey,Corporate,178,9,4165.47,At-Risk / Dormant
+CU-10230,Erin Bishop,Corporate,291,9,6640.91,At-Risk / Dormant
+CU-10231,Madison Marshall,Consumer,163,9,2454.98,At-Risk / Dormant
+CU-10232,Marie Wilson,Corporate,4,12,5875.01,High-Value Loyal
+CU-10233,Andrew Ferrell,Consumer,14,9,6248.07,At-Risk / Dormant
+CU-10234,David Medina,Consumer,19,17,26293.83,High-Value Loyal
+CU-10235,Jacob Avery,Corporate,46,15,8072.01,High-Value Loyal
+CU-10236,Kimberly Matthews,Consumer,410,7,8800.01,At-Risk / Dormant
+CU-10237,Stacey Pena,Consumer,553,8,9097.92,At-Risk / Dormant
+CU-10238,Lisa Crosby,Corporate,106,6,2536.07,At-Risk / Dormant
+CU-10239,Michael Robinson,Consumer,40,15,16898.45,High-Value Loyal
+CU-10240,David Cox,Home Office,77,15,21979.41,High-Value Loyal
+CU-10241,Mrs. Stephanie Newman,Home Office,8,13,13177.21,High-Value Loyal
+CU-10242,Donald Donaldson,Home Office,4,14,29439.14,High-Value Loyal
+CU-10243,Samantha Davis,Consumer,367,9,7438.36,At-Risk / Dormant
+CU-10244,Mark Maddox,Consumer,301,14,12101.45,High-Value Loyal
+CU-10245,Gavin Zhang,Home Office,11,11,12965.24,High-Value Loyal
+CU-10246,Christine Gallegos,Consumer,96,13,13568.65,High-Value Loyal
+CU-10247,Laurie Li,Home Office,39,10,9247.32,High-Value Loyal
+CU-10248,Raymond Kramer,Home Office,129,15,20993.66,High-Value Loyal
+CU-10249,Destiny Riggs,Home Office,170,13,25406.04,High-Value Loyal
+CU-10250,Ms. Rebecca Rodriguez,Consumer,63,24,21581.33,High-Value Loyal
+CU-10251,Bonnie Howard,Consumer,64,12,20721.54,High-Value Loyal
+CU-10252,Leah Smith,Home Office,2,8,14553.47,High-Value Loyal
+CU-10253,Cameron Fisher,Consumer,8,14,15926.04,High-Value Loyal
+CU-10254,Arthur West,Consumer,30,15,15131.0,High-Value Loyal
+CU-10255,Kevin Hayes,Corporate,10,9,5073.11,At-Risk / Dormant
+CU-10256,Luis Acosta,Home Office,7,11,13002.37,High-Value Loyal
+CU-10257,Mary Turner,Corporate,16,18,19084.62,High-Value Loyal
+CU-10258,Amanda Lutz,Corporate,413,12,10084.38,At-Risk / Dormant
+CU-10259,Jessica Rodriguez,Consumer,235,8,8589.04,At-Risk / Dormant
+CU-10260,Jill Lam,Corporate,108,12,9421.08,High-Value Loyal
+CU-10261,Charles Martinez,Home Office,13,16,8165.59,High-Value Loyal
+CU-10262,Lauren Joseph,Consumer,18,12,11953.01,High-Value Loyal
+CU-10263,Kyle Phillips,Consumer,203,8,7931.03,At-Risk / Dormant
+CU-10264,Jessica Mcguire,Home Office,410,6,8151.44,At-Risk / Dormant
+CU-10265,Matthew Rich,Corporate,104,8,4872.09,At-Risk / Dormant
+CU-10266,Sharon Jordan,Corporate,29,12,14544.49,High-Value Loyal
+CU-10267,Jennifer Wilcox,Corporate,7,19,27832.16,High-Value Loyal
+CU-10268,Nicholas Edwards,Consumer,18,9,4940.12,At-Risk / Dormant
+CU-10269,David Mckay,Consumer,35,14,16764.23,High-Value Loyal
+CU-10270,Kara Davis,Corporate,69,8,9372.49,At-Risk / Dormant
+CU-10271,Jeffrey Garner,Corporate,31,18,24706.36,High-Value Loyal
+CU-10272,Carlos Brown,Home Office,34,9,12140.52,High-Value Loyal
+CU-10273,Kristina Santiago,Home Office,59,8,5646.06,At-Risk / Dormant
+CU-10274,Shane Pugh,Consumer,11,11,12195.47,High-Value Loyal
+CU-10275,Thomas Williams,Consumer,7,13,27778.95,High-Value Loyal
+CU-10276,Erik Garcia,Corporate,334,9,7010.86,At-Risk / Dormant
+CU-10277,Brittney Olson,Corporate,15,7,8249.8,At-Risk / Dormant
+CU-10278,Hayley Hawkins,Corporate,187,13,9013.33,High-Value Loyal
+CU-10279,Donald Perez,Corporate,59,13,13957.38,High-Value Loyal
+CU-10280,Justin Saunders,Home Office,370,8,18665.29,At-Risk / Dormant
+CU-10281,Megan Hawkins,Consumer,36,8,1632.69,At-Risk / Dormant
+CU-10282,Mary Steele,Consumer,132,14,16725.74,High-Value Loyal
+CU-10283,Donald Farmer,Consumer,46,13,9719.8,High-Value Loyal
+CU-10284,Heather White,Corporate,7,14,14333.16,High-Value Loyal
+CU-10285,Matthew Jones,Consumer,76,9,3830.61,At-Risk / Dormant
+CU-10286,Valerie Davis,Consumer,145,10,21750.67,High-Value Loyal
+CU-10287,Jamie Chavez,Consumer,329,11,7266.22,At-Risk / Dormant
+CU-10288,Eric Nguyen,Consumer,378,14,22268.61,High-Value Loyal
+CU-10289,Linda Ware,Corporate,27,20,18150.67,High-Value Loyal
+CU-10290,Paul Williams,Consumer,178,8,7713.3,At-Risk / Dormant
+CU-10291,Jeremy Coleman,Consumer,17,15,20060.9,High-Value Loyal
+CU-10292,Jennifer Lewis,Corporate,20,15,5869.62,High-Value Loyal
+CU-10293,Haley Rodriguez,Consumer,6,18,26464.64,High-Value Loyal
+CU-10294,Leslie Rose,Consumer,98,17,20273.5,High-Value Loyal
+CU-10295,Daniel Joyce,Consumer,4,13,5826.62,High-Value Loyal
+CU-10296,Dan Dougherty,Corporate,22,13,27836.68,High-Value Loyal
+CU-10297,Pamela Roberts,Consumer,484,12,9112.22,At-Risk / Dormant
+CU-10298,Jonathan Jordan,Corporate,187,14,30108.23,High-Value Loyal
+CU-10299,Joseph Hall,Consumer,43,12,4412.85,At-Risk / Dormant
+CU-10300,Mary Gomez,Consumer,22,6,18921.94,At-Risk / Dormant
+CU-10301,Patrick Graham,Consumer,5,14,26655.38,High-Value Loyal
+CU-10302,Blake Edwards,Consumer,111,14,12908.95,High-Value Loyal
+CU-10303,Jared Bowman,Corporate,153,8,5848.88,At-Risk / Dormant
+CU-10304,Jared Burch,Corporate,78,14,29459.09,High-Value Loyal
+CU-10305,Travis Stevens,Home Office,35,13,27168.62,High-Value Loyal
+CU-10306,Heidi Kim,Consumer,21,12,8245.26,High-Value Loyal
+CU-10307,Jeffrey Morales,Consumer,37,14,14508.46,High-Value Loyal
+CU-10308,Seth Reese,Corporate,208,13,11666.65,High-Value Loyal
+CU-10309,Richard Jones,Consumer,135,13,20939.89,High-Value Loyal
+CU-10310,Kerry Lee,Consumer,162,8,6164.0,At-Risk / Dormant
+CU-10311,Heather Mullen,Consumer,15,13,6543.64,High-Value Loyal
+CU-10312,Brittany Garcia,Consumer,58,12,8980.16,High-Value Loyal
+CU-10313,Christopher Hernandez,Home Office,3,10,9522.77,High-Value Loyal
+CU-10314,Angela Bean,Corporate,12,8,6766.84,At-Risk / Dormant
+CU-10315,Julie Elliott,Corporate,98,17,15625.02,High-Value Loyal
+CU-10316,Melanie Macias,Consumer,437,10,8718.69,At-Risk / Dormant
+CU-10317,Victoria Morris,Consumer,93,14,15241.89,High-Value Loyal
+CU-10318,Emily Gonzales,Consumer,274,14,12522.2,High-Value Loyal
+CU-10319,Mark Hogan,Consumer,17,22,16893.45,High-Value Loyal
+CU-10320,Heather Jones,Consumer,119,12,8552.85,High-Value Loyal
+CU-10321,Andrew Wood,Corporate,93,15,30178.68,High-Value Loyal
+CU-10322,Matthew Madden,Corporate,26,15,14689.05,High-Value Loyal
+CU-10323,Kirk Cruz,Consumer,35,11,6739.97,At-Risk / Dormant
+CU-10324,Tiffany Stevenson,Home Office,25,10,11786.92,High-Value Loyal
+CU-10325,Terry Armstrong,Corporate,15,13,8920.99,High-Value Loyal
+CU-10326,Larry Mason,Corporate,10,11,14858.44,High-Value Loyal
+CU-10327,Joanna Shepherd,Corporate,28,11,8628.92,High-Value Loyal
+CU-10328,Vickie Miller,Consumer,49,14,21583.38,High-Value Loyal
+CU-10329,Amanda Zimmerman,Consumer,65,19,20702.82,High-Value Loyal
+CU-10330,Kelly Bishop MD,Consumer,338,14,15407.57,High-Value Loyal
+CU-10331,Jasmine Schroeder,Corporate,45,17,19127.21,High-Value Loyal
+CU-10332,Amy Mccoy,Consumer,54,18,23657.76,High-Value Loyal
+CU-10333,Gary Grant,Consumer,107,14,4059.14,At-Risk / Dormant
+CU-10334,David York,Consumer,14,12,11363.47,High-Value Loyal
+CU-10335,Lindsey Hernandez,Consumer,6,11,32826.89,High-Value Loyal
+CU-10336,Matthew Rangel,Home Office,25,5,4736.35,At-Risk / Dormant
+CU-10337,Matthew Bates,Corporate,3,9,6364.0,At-Risk / Dormant
+CU-10338,Michael Miller,Consumer,49,20,23301.11,High-Value Loyal
+CU-10339,Maria Murphy,Consumer,33,12,13674.23,High-Value Loyal
+CU-10340,Michael Valentine,Consumer,387,12,20026.31,At-Risk / Dormant
+CU-10341,Susan Davis DDS,Consumer,89,12,5748.31,At-Risk / Dormant
+CU-10342,Alicia Parker,Consumer,6,9,6325.01,At-Risk / Dormant
+CU-10343,Gloria Miranda,Consumer,24,10,5804.74,At-Risk / Dormant
+CU-10344,Zachary Moore,Consumer,231,16,6803.74,High-Value Loyal
+CU-10345,Richard Romero,Corporate,7,15,10856.0,High-Value Loyal
+CU-10346,Nancy Rose,Corporate,279,13,9569.82,At-Risk / Dormant
+CU-10347,Sherri Williamson,Consumer,57,15,10526.71,High-Value Loyal
+CU-10348,Brittany White,Consumer,254,6,10906.1,At-Risk / Dormant
+CU-10349,Lori Orr,Corporate,103,14,18327.14,High-Value Loyal
+CU-10350,Amanda Diaz,Consumer,7,22,11399.8,High-Value Loyal
+CU-10351,Tracy Bishop,Home Office,33,17,21474.5,High-Value Loyal
+CU-10352,Rachel Young,Corporate,51,14,16739.78,High-Value Loyal
+CU-10353,Vincent Mueller,Consumer,181,13,6592.36,At-Risk / Dormant
+CU-10354,Cheyenne Gregory,Consumer,133,10,4903.46,At-Risk / Dormant
+CU-10355,Jessica Hammond,Corporate,11,14,15654.84,High-Value Loyal
+CU-10356,Kathryn Barnes,Consumer,10,9,5600.99,At-Risk / Dormant
+CU-10357,Curtis Jacobs,Corporate,62,11,11819.52,High-Value Loyal
+CU-10358,Amy Castillo,Home Office,50,8,11474.43,At-Risk / Dormant
+CU-10359,Timothy Dawson,Corporate,154,14,3145.07,At-Risk / Dormant
+CU-10360,Belinda Miller,Consumer,70,15,17500.75,High-Value Loyal
+CU-10361,Jerry Palmer,Corporate,89,8,11392.74,At-Risk / Dormant
+CU-10362,Anna Lozano,Consumer,104,5,3963.21,At-Risk / Dormant
+CU-10363,Stacey Arias,Consumer,58,6,10359.51,At-Risk / Dormant
+CU-10364,James Brooks,Home Office,125,6,4913.52,At-Risk / Dormant
+CU-10365,Brad Walker,Consumer,2,8,8327.33,At-Risk / Dormant
+CU-10366,Brett Espinoza,Home Office,117,13,10139.41,High-Value Loyal
+CU-10367,Charles Johnson,Home Office,404,6,19566.42,At-Risk / Dormant
+CU-10368,Kaitlyn Guerra,Consumer,3,10,12990.37,High-Value Loyal
+CU-10369,Julie Gilbert,Consumer,29,12,19534.24,High-Value Loyal
+CU-10370,Alicia Lewis,Consumer,171,5,4391.16,At-Risk / Dormant
+CU-10371,Todd Lynch,Consumer,30,15,13813.87,High-Value Loyal
+CU-10372,Ricardo Young,Consumer,47,14,7432.71,High-Value Loyal
+CU-10373,David Fowler,Corporate,187,7,2221.68,At-Risk / Dormant
+CU-10374,Amy Copeland,Consumer,66,10,6107.66,At-Risk / Dormant
+CU-10375,Mr. Mark Andrews DDS,Consumer,229,12,16550.19,High-Value Loyal
+CU-10376,Aaron Gomez,Corporate,48,14,6227.59,High-Value Loyal
+CU-10377,Chelsea Barnett,Consumer,52,12,11496.16,High-Value Loyal
+CU-10378,Heather Ashley,Corporate,30,11,4661.41,At-Risk / Dormant
+CU-10379,Rachel Romero,Consumer,47,13,5812.5,High-Value Loyal
+CU-10380,Shane Williams,Consumer,97,18,25887.48,High-Value Loyal
+CU-10381,James Burgess,Corporate,244,5,15636.64,At-Risk / Dormant
+CU-10382,Austin Allen,Corporate,21,17,10943.93,High-Value Loyal
+CU-10383,Ashley Perkins,Home Office,16,19,30261.33,High-Value Loyal
+CU-10384,Brandi Bell,Corporate,28,14,7598.54,High-Value Loyal
+CU-10385,Marvin Greer,Corporate,60,13,11875.28,High-Value Loyal
+CU-10386,Veronica Mendoza,Consumer,59,4,1752.03,At-Risk / Dormant
+CU-10387,Chad Baldwin,Consumer,2,15,24560.22,High-Value Loyal
+CU-10388,Amanda Harris,Corporate,53,6,11743.51,At-Risk / Dormant
+CU-10389,Stacey Stewart,Corporate,325,12,17647.52,High-Value Loyal
+CU-10390,James Ochoa,Home Office,11,18,27336.97,High-Value Loyal
+CU-10391,Andrew Lucas,Consumer,10,12,6970.46,High-Value Loyal
+CU-10392,Scott Williams,Consumer,51,11,12304.74,High-Value Loyal
+CU-10393,Denise Lloyd,Corporate,6,14,21683.72,High-Value Loyal
+CU-10394,James Gonzales,Consumer,51,11,9831.7,High-Value Loyal
+CU-10395,Gina Lopez,Home Office,2,13,8397.79,High-Value Loyal
+CU-10396,Holly Salinas,Home Office,45,12,11781.37,High-Value Loyal
+CU-10397,Bradley Coleman,Consumer,39,9,13883.54,High-Value Loyal
+CU-10398,Zachary White,Corporate,33,10,12130.36,High-Value Loyal
+CU-10399,Brian Murphy,Corporate,2,14,16335.74,High-Value Loyal
+CU-10400,Jeremy Robbins,Consumer,80,10,8349.0,At-Risk / Dormant
+CU-10401,Jeremy West,Home Office,19,7,6354.56,At-Risk / Dormant
+CU-10402,Susan Mendez,Consumer,97,20,37678.22,High-Value Loyal
+CU-10403,Mark Moody,Corporate,35,17,14167.51,High-Value Loyal
+CU-10404,Michael Sullivan,Consumer,5,13,9248.91,High-Value Loyal
+CU-10405,Nicole Moore,Home Office,96,11,14262.67,High-Value Loyal
+CU-10406,Samuel Gregory,Consumer,4,16,15092.2,High-Value Loyal
+CU-10407,Cameron Young,Consumer,117,14,11843.75,High-Value Loyal
+CU-10408,Heidi Herring,Home Office,250,12,10254.32,At-Risk / Dormant
+CU-10409,Christian Cole,Consumer,41,9,7532.37,At-Risk / Dormant
+CU-10410,Jeremy Jones,Consumer,186,8,10063.67,At-Risk / Dormant
+CU-10411,Jacob Edwards,Home Office,40,9,4670.87,At-Risk / Dormant
+CU-10412,Tyler Johnson,Home Office,318,7,7756.19,At-Risk / Dormant
+CU-10413,Joseph Mcintyre,Corporate,16,8,1250.44,At-Risk / Dormant
+CU-10414,Reginald Padilla,Corporate,4,18,20592.45,High-Value Loyal
+CU-10415,Logan Benson,Consumer,61,9,7119.91,At-Risk / Dormant
+CU-10416,Mrs. Brandy Jones MD,Consumer,116,11,4913.05,At-Risk / Dormant
+CU-10417,Yolanda Cochran,Consumer,48,10,13686.7,High-Value Loyal
+CU-10418,Victoria Contreras,Corporate,56,12,23461.52,High-Value Loyal
+CU-10419,Krista Roberts,Corporate,2,9,3008.51,At-Risk / Dormant
+CU-10420,Christopher Mckinney,Corporate,18,12,13031.5,High-Value Loyal
+CU-10421,Carrie Ward,Corporate,47,12,19101.1,High-Value Loyal
+CU-10422,William Conner,Consumer,5,9,6865.58,At-Risk / Dormant
+CU-10423,Johnny Ward,Consumer,49,12,36378.09,High-Value Loyal
+CU-10424,Julie Bird,Consumer,105,11,11431.95,High-Value Loyal
+CU-10425,Stephen Jones,Consumer,278,11,10205.07,At-Risk / Dormant
+CU-10426,Mitchell Mendoza,Consumer,78,17,15032.78,High-Value Loyal
+CU-10427,Jason Andrews,Home Office,44,10,5387.83,At-Risk / Dormant
+CU-10428,Evan Jones,Consumer,107,10,13316.54,High-Value Loyal
+CU-10429,Joseph Anderson,Consumer,102,10,12831.09,High-Value Loyal
+CU-10430,Kristen Matthews,Consumer,158,16,12620.36,High-Value Loyal
+CU-10431,Betty Shaw,Corporate,2,10,17565.42,High-Value Loyal
+CU-10432,Sandra Holmes,Corporate,109,17,24522.05,High-Value Loyal
+CU-10433,Christopher Donovan,Consumer,31,7,7709.0,At-Risk / Dormant
+CU-10434,Travis Stone,Consumer,15,13,11522.55,High-Value Loyal
+CU-10435,Blake Gonzalez,Corporate,7,10,29614.98,High-Value Loyal
+CU-10436,Denise Weber,Consumer,32,12,17613.98,High-Value Loyal
+CU-10437,Anna Davidson,Corporate,19,11,4288.06,At-Risk / Dormant
+CU-10438,Lauren Jackson,Corporate,24,12,7347.76,High-Value Loyal
+CU-10439,Stephanie Morgan,Consumer,47,11,12143.72,High-Value Loyal
+CU-10440,Amanda Shields,Consumer,89,11,10320.71,High-Value Loyal
+CU-10441,Travis Wise,Home Office,172,18,24381.66,High-Value Loyal
+CU-10442,Daniel Armstrong,Consumer,238,8,2143.0,At-Risk / Dormant
+CU-10443,Amanda Small,Consumer,21,14,8541.08,High-Value Loyal
+CU-10444,Maria Turner,Corporate,113,16,8309.43,High-Value Loyal
+CU-10445,Robert Sullivan,Home Office,1,16,16754.15,High-Value Loyal
+CU-10446,Michael Moore,Home Office,251,14,17374.9,High-Value Loyal
+CU-10447,John Peterson,Corporate,108,10,6853.73,At-Risk / Dormant
+CU-10448,Scott Flores,Consumer,263,12,7176.96,At-Risk / Dormant
+CU-10449,Haley Ross PhD,Consumer,5,11,13860.57,High-Value Loyal
+CU-10450,Ashley Allen,Corporate,37,10,10222.57,High-Value Loyal
+CU-10451,Jerry Thomas,Corporate,129,13,24552.58,High-Value Loyal
+CU-10452,Tony Lin,Consumer,349,10,10712.89,At-Risk / Dormant
+CU-10453,Victor Barrera,Home Office,54,9,15712.99,High-Value Loyal
+CU-10454,Taylor Griffith,Consumer,362,9,21361.3,At-Risk / Dormant
+CU-10455,Christopher Ferrell,Consumer,53,4,883.7,At-Risk / Dormant
+CU-10456,Shawn Jimenez,Consumer,347,15,19174.27,High-Value Loyal
+CU-10457,James Bryant,Consumer,143,10,17530.64,High-Value Loyal
+CU-10458,Kevin Williams,Consumer,132,5,16903.37,At-Risk / Dormant
+CU-10459,Kyle Cameron,Consumer,18,7,13527.77,At-Risk / Dormant
+CU-10460,Donna Smith,Consumer,18,13,7644.36,High-Value Loyal
+CU-10461,Cesar Baker,Corporate,18,17,20394.01,High-Value Loyal
+CU-10462,Jamie Williams,Corporate,122,11,4208.08,At-Risk / Dormant
+CU-10463,Justin Cox,Corporate,194,15,6756.06,High-Value Loyal
+CU-10464,James Cole,Home Office,127,11,4441.43,At-Risk / Dormant
+CU-10465,Samantha Hanson,Consumer,57,14,7021.52,High-Value Loyal
+CU-10466,Betty Davis,Consumer,27,14,10830.44,High-Value Loyal
+CU-10467,William Grant,Home Office,6,13,8659.04,High-Value Loyal
+CU-10468,Charles Morrison,Consumer,23,14,17656.68,High-Value Loyal
+CU-10469,Andrew Williams,Home Office,19,19,20186.57,High-Value Loyal
+CU-10470,Regina Stone,Consumer,35,12,16168.26,High-Value Loyal
+CU-10471,Steven Taylor,Home Office,188,10,16454.66,High-Value Loyal
+CU-10472,Emily Long,Consumer,165,14,7427.04,High-Value Loyal
+CU-10473,Sarah Wheeler,Home Office,146,8,14213.94,At-Risk / Dormant
+CU-10474,Katrina Burns,Consumer,35,17,29163.19,High-Value Loyal
+CU-10475,Karen Smith,Home Office,21,13,7812.82,High-Value Loyal
+CU-10476,Brian Butler,Consumer,221,11,7492.73,At-Risk / Dormant
+CU-10477,Steven Wiggins,Corporate,24,14,11899.09,High-Value Loyal
+CU-10478,Linda Baker,Home Office,21,14,18645.22,High-Value Loyal
+CU-10479,Valerie Lane,Consumer,24,9,6974.63,At-Risk / Dormant
+CU-10480,Anthony Castillo,Corporate,31,8,17861.89,High-Value Loyal
+CU-10481,Michelle Hampton,Corporate,22,8,10962.24,At-Risk / Dormant
+CU-10482,Roberto Allen,Consumer,23,8,6839.47,At-Risk / Dormant
+CU-10483,Melody Lee,Corporate,77,11,13214.97,High-Value Loyal
+CU-10484,Jason Gutierrez,Corporate,5,8,6550.31,At-Risk / Dormant
+CU-10485,Jonathan Carr,Home Office,6,13,14713.12,High-Value Loyal
+CU-10486,Ryan Luna,Consumer,2,12,12456.19,High-Value Loyal
+CU-10487,Kelly Hoffman,Consumer,177,13,7006.01,At-Risk / Dormant
+CU-10488,Mrs. Jamie Frye DDS,Home Office,16,8,6875.57,At-Risk / Dormant
+CU-10489,Kimberly Lowe,Home Office,38,17,13142.72,High-Value Loyal
+CU-10490,Melanie Lara,Consumer,18,19,17345.56,High-Value Loyal
+CU-10491,John Bernard,Corporate,12,8,12614.52,At-Risk / Dormant
+CU-10492,Edwin David,Consumer,15,12,2319.29,At-Risk / Dormant
+CU-10493,Dr. Michele Vaughn,Consumer,2,17,9132.28,High-Value Loyal
+CU-10494,John Castro DVM,Consumer,36,17,18945.28,High-Value Loyal
+CU-10495,Donna Berry,Consumer,113,10,14340.57,High-Value Loyal
+CU-10496,Stephanie Foster,Corporate,103,13,13630.22,High-Value Loyal
+CU-10497,Raymond Thomas,Consumer,2,14,14598.71,High-Value Loyal
+CU-10498,Tyler Miller,Home Office,128,5,16986.06,At-Risk / Dormant
+CU-10499,Mary Burgess,Home Office,26,10,6455.4,At-Risk / Dormant
+CU-10500,Ronald Nelson,Corporate,39,17,21480.76,High-Value Loyal
+CU-10501,Denise Rodriguez,Consumer,32,13,12352.57,High-Value Loyal
+CU-10502,Cynthia Williams,Consumer,112,12,9630.03,High-Value Loyal
+CU-10503,Courtney Hall,Corporate,34,5,7145.03,At-Risk / Dormant
+CU-10504,Gary Kennedy,Corporate,253,9,19252.55,At-Risk / Dormant
+CU-10505,Brenda Oconnell,Consumer,48,17,10490.65,High-Value Loyal
+CU-10506,Brooke Delgado,Home Office,225,7,6023.58,At-Risk / Dormant
+CU-10507,Karen Santos,Corporate,46,11,4821.64,At-Risk / Dormant
+CU-10508,Donna Mitchell,Home Office,566,5,2153.99,At-Risk / Dormant
+CU-10509,Randy Pearson,Corporate,11,15,16184.36,High-Value Loyal
+CU-10510,Parker Jefferson,Corporate,136,14,12900.53,High-Value Loyal
+CU-10511,Thomas Butler,Consumer,19,14,20500.4,High-Value Loyal
+CU-10512,Taylor Johnson,Home Office,216,13,12711.81,High-Value Loyal
+CU-10513,Rachel Lopez,Home Office,96,9,6350.17,At-Risk / Dormant
+CU-10514,Shelia Roberts,Consumer,16,11,17749.98,High-Value Loyal
+CU-10515,Edwin Morrison,Consumer,158,8,11437.44,At-Risk / Dormant
+CU-10516,Frances Gibson,Consumer,332,8,6653.36,At-Risk / Dormant
+CU-10517,Kelly Small,Corporate,23,11,15873.21,High-Value Loyal
+CU-10518,Jonathan Nelson,Home Office,46,18,14195.1,High-Value Loyal
+CU-10519,Erin Simon,Consumer,4,14,16870.78,High-Value Loyal
+CU-10520,Michelle Smith,Corporate,6,16,10530.87,High-Value Loyal
+CU-10521,Edward Craig,Consumer,76,8,5251.51,At-Risk / Dormant
+CU-10522,Levi Fowler,Home Office,145,8,3170.22,At-Risk / Dormant
+CU-10523,Jeffrey Murphy,Corporate,93,9,4858.92,At-Risk / Dormant
+CU-10524,Brandon Holden,Corporate,434,5,8847.73,At-Risk / Dormant
+CU-10525,Timothy Smith,Consumer,22,10,8226.7,At-Risk / Dormant
+CU-10526,Jeremy Adams,Consumer,68,8,3919.92,At-Risk / Dormant
+CU-10527,Kevin Berry,Consumer,1,15,17658.58,High-Value Loyal
+CU-10528,Ian Young,Consumer,14,12,14308.38,High-Value Loyal
+CU-10529,Julie Moore,Home Office,34,17,27946.36,High-Value Loyal
+CU-10530,Tammy Barron,Corporate,54,17,12027.02,High-Value Loyal
+CU-10531,Melissa Fowler,Home Office,91,12,7572.6,High-Value Loyal
+CU-10532,Holly Walker,Home Office,31,7,9810.81,At-Risk / Dormant
+CU-10533,Karen Gibson,Corporate,50,14,23853.22,High-Value Loyal
+CU-10534,Jacqueline Miles DVM,Corporate,216,19,22934.42,High-Value Loyal
+CU-10535,Rebecca Petersen,Home Office,34,19,13503.43,High-Value Loyal
+CU-10536,Melanie Larson,Corporate,12,13,17037.59,High-Value Loyal
+CU-10537,Kelly Rice,Consumer,31,13,15556.76,High-Value Loyal
+CU-10538,Thomas Rodriguez,Consumer,119,16,22172.34,High-Value Loyal
+CU-10539,Stephanie Harris,Consumer,78,14,8828.17,High-Value Loyal
+CU-10540,Carmen Bond,Home Office,24,19,10454.48,High-Value Loyal
+CU-10541,Michael Love,Corporate,9,16,10545.79,High-Value Loyal
+CU-10542,Steven Griffin Jr.,Consumer,20,13,10707.0,High-Value Loyal
+CU-10543,Jason Elliott,Corporate,120,11,13088.19,High-Value Loyal
+CU-10544,Megan Parker,Corporate,11,10,18867.43,High-Value Loyal
+CU-10545,David Smith,Consumer,97,10,21543.82,High-Value Loyal
+CU-10546,Benjamin Henderson,Consumer,5,13,6383.26,High-Value Loyal
+CU-10547,Kimberly Brown,Corporate,19,8,4980.33,At-Risk / Dormant
+CU-10548,Victoria Kennedy,Consumer,35,11,7030.53,At-Risk / Dormant
+CU-10549,Christopher Taylor,Corporate,33,17,17683.08,High-Value Loyal
+CU-10550,Monica Stuart,Consumer,103,14,10615.37,High-Value Loyal
+CU-10551,Steven West,Home Office,71,10,7580.67,At-Risk / Dormant
+CU-10552,Jamie Miller,Corporate,24,10,5210.65,At-Risk / Dormant
+CU-10553,Shelly Anderson,Corporate,12,18,18113.52,High-Value Loyal
+CU-10554,Barbara Haney,Home Office,22,16,24303.42,High-Value Loyal
+CU-10555,Cameron Irwin,Consumer,187,4,1697.65,At-Risk / Dormant
+CU-10556,Nicole Good,Consumer,15,12,15477.36,High-Value Loyal
+CU-10557,Nathan Coleman,Consumer,11,16,21918.63,High-Value Loyal
+CU-10558,David Murray,Corporate,30,14,28401.71,High-Value Loyal
+CU-10559,Colin Golden,Corporate,70,9,18160.9,High-Value Loyal
+CU-10560,Amanda Keller,Corporate,117,10,11196.6,At-Risk / Dormant
+CU-10561,Taylor Small,Consumer,29,10,9982.23,High-Value Loyal
+CU-10562,Austin Wheeler,Consumer,169,15,15287.68,High-Value Loyal
+CU-10563,Michael Brennan,Consumer,21,14,26108.86,High-Value Loyal
+CU-10564,Andrew Gonzales,Consumer,32,12,6384.62,High-Value Loyal
+CU-10565,Nicole Parsons,Corporate,3,15,21110.97,High-Value Loyal
+CU-10566,Wyatt Young,Consumer,21,15,25510.24,High-Value Loyal
+CU-10567,Laura Ray,Consumer,10,12,9308.62,High-Value Loyal
+CU-10568,Sabrina Young,Home Office,44,16,30362.02,High-Value Loyal
+CU-10569,Victoria Boyd,Consumer,18,18,18601.06,High-Value Loyal
+CU-10570,Donald Hawkins,Consumer,171,15,8542.93,High-Value Loyal
+CU-10571,Nancy Thompson,Corporate,155,10,14479.11,High-Value Loyal
+CU-10572,Kristi Williams,Consumer,17,17,14386.04,High-Value Loyal
+CU-10573,Mason James,Corporate,87,9,13890.67,High-Value Loyal
+CU-10574,Melissa Russell,Home Office,10,17,23959.93,High-Value Loyal
+CU-10575,Clinton Medina,Home Office,40,14,21144.24,High-Value Loyal
+CU-10576,Darin Mathews,Consumer,202,9,5989.33,At-Risk / Dormant
+CU-10577,Joel Brown,Home Office,36,7,4079.14,At-Risk / Dormant
+CU-10578,Jason Moreno,Consumer,10,16,14066.05,High-Value Loyal
+CU-10579,David Rivera,Consumer,6,15,11865.11,High-Value Loyal
+CU-10580,Jerry Watson,Consumer,4,16,19754.53,High-Value Loyal
+CU-10581,Sandra Williams,Home Office,38,16,10297.01,High-Value Loyal
+CU-10582,Larry Williams,Consumer,70,11,9893.99,High-Value Loyal
+CU-10583,Robert Matthews,Consumer,115,11,16297.13,High-Value Loyal
+CU-10584,Claire Clark,Corporate,25,13,19408.37,High-Value Loyal
+CU-10585,Elizabeth Stout,Consumer,197,10,20881.25,High-Value Loyal
+CU-10586,Colton Figueroa,Consumer,203,16,19121.51,High-Value Loyal
+CU-10587,Nicole Rocha,Consumer,22,8,10135.34,At-Risk / Dormant
+CU-10588,Michele Sanders,Consumer,52,13,5919.08,High-Value Loyal
+CU-10589,Frank Campbell,Consumer,33,10,3936.61,At-Risk / Dormant
+CU-10590,Matthew Parker,Consumer,25,14,9433.31,High-Value Loyal
+CU-10591,Stephen Owens,Corporate,34,13,9274.41,High-Value Loyal
+CU-10592,Miranda Gill,Consumer,9,18,11064.06,High-Value Loyal
+CU-10593,Dale Edwards,Consumer,124,12,15863.61,High-Value Loyal
+CU-10594,Sean Figueroa,Home Office,249,10,20112.48,High-Value Loyal
+CU-10595,Juan Silva,Consumer,57,14,24603.75,High-Value Loyal
+CU-10596,Elizabeth Gonzalez,Corporate,54,14,10920.25,High-Value Loyal
+CU-10597,Kelly Sanchez,Consumer,1,11,18157.61,High-Value Loyal
+CU-10598,Terri Morgan,Consumer,46,15,7769.96,High-Value Loyal
+CU-10599,Katherine Cummings,Consumer,30,14,18698.28,High-Value Loyal
+CU-10600,Julia Oconnor,Consumer,54,12,13543.11,High-Value Loyal
+CU-10601,Charles Payne,Consumer,23,18,19026.45,High-Value Loyal
+CU-10602,Steve Mooney,Consumer,9,12,15469.87,High-Value Loyal
+CU-10603,Kelly Combs,Consumer,8,12,9133.33,High-Value Loyal
+CU-10604,Robert Williams,Consumer,115,21,28131.69,High-Value Loyal
+CU-10605,Chad Mccoy,Consumer,12,9,7534.19,At-Risk / Dormant
+CU-10606,Chris Robinson,Consumer,36,11,14108.65,High-Value Loyal
+CU-10607,Antonio Little,Consumer,36,13,20734.01,High-Value Loyal
+CU-10608,Susan Hopkins,Consumer,19,18,18950.51,High-Value Loyal
+CU-10609,Joseph Jenkins,Corporate,10,18,15163.34,High-Value Loyal
+CU-10610,Nathan Nichols,Consumer,312,9,9041.28,At-Risk / Dormant
+CU-10611,Jonathan Wolfe,Corporate,32,12,12422.96,High-Value Loyal
+CU-10612,Todd White,Corporate,101,7,6710.04,At-Risk / Dormant
+CU-10613,Kelly Allen,Consumer,18,12,21286.38,High-Value Loyal
+CU-10614,Dawn Gomez,Home Office,4,13,27169.93,High-Value Loyal
+CU-10615,Angela Chung,Home Office,201,10,8974.14,At-Risk / Dormant
+CU-10616,David Terry,Consumer,48,11,22031.17,High-Value Loyal
+CU-10617,Ronald Miller,Consumer,111,9,3982.28,At-Risk / Dormant
+CU-10618,Marie Johnson MD,Corporate,9,11,9308.83,High-Value Loyal
+CU-10619,John Walsh,Corporate,44,11,7084.78,At-Risk / Dormant
+CU-10620,Angela Bruce,Consumer,8,14,13815.38,High-Value Loyal
+CU-10621,Erin Madden,Consumer,165,17,25639.17,High-Value Loyal
+CU-10622,Stephanie Ellison,Consumer,27,11,13259.21,High-Value Loyal
+CU-10623,Steven Schwartz,Consumer,87,17,16705.73,High-Value Loyal
+CU-10624,Denise Glass,Corporate,42,14,27149.92,High-Value Loyal
+CU-10625,Diana Daniels,Consumer,36,13,33820.76,High-Value Loyal
+CU-10626,Cassie Jefferson,Consumer,144,10,9516.92,At-Risk / Dormant
+CU-10627,Daniel Thomas,Corporate,37,14,21023.32,High-Value Loyal
+CU-10628,Samantha Hickman,Consumer,242,12,18087.94,High-Value Loyal
+CU-10629,Justin Knight,Consumer,98,13,7889.06,High-Value Loyal
+CU-10630,Megan Fernandez,Corporate,4,11,4914.56,At-Risk / Dormant
+CU-10631,Patrick Gibbs,Home Office,391,11,10628.02,At-Risk / Dormant
+CU-10632,Angela Mcgee,Consumer,21,16,29632.12,High-Value Loyal
+CU-10633,Brent Hall,Consumer,94,12,5738.31,At-Risk / Dormant
+CU-10634,Larry Austin,Consumer,275,14,26223.02,High-Value Loyal
+CU-10635,Tracy Nguyen,Consumer,110,11,16682.38,High-Value Loyal
+CU-10636,Rachel Hayes,Consumer,76,10,15962.39,High-Value Loyal
+CU-10637,Juan Bennett,Consumer,24,17,20243.9,High-Value Loyal
+CU-10638,Kevin James,Consumer,156,14,16807.31,High-Value Loyal
+CU-10639,Elizabeth Wright,Consumer,52,10,4954.58,At-Risk / Dormant
+CU-10640,Derrick James,Consumer,98,7,7976.27,At-Risk / Dormant
+CU-10641,Brittany Price,Consumer,424,7,5185.46,At-Risk / Dormant
+CU-10642,Brandon Hahn,Consumer,25,15,12529.79,High-Value Loyal
+CU-10643,Philip Garcia,Consumer,23,14,17580.62,High-Value Loyal
+CU-10644,Jeffrey Hawkins,Consumer,7,12,10590.44,High-Value Loyal
+CU-10645,Ashley Davis,Home Office,21,9,7197.29,At-Risk / Dormant
+CU-10646,Linda Mueller,Corporate,23,16,19677.11,High-Value Loyal
+CU-10647,Alexandria Gutierrez,Corporate,112,11,10421.73,High-Value Loyal
+CU-10648,Misty Hansen,Corporate,95,8,6379.7,At-Risk / Dormant
+CU-10649,Dana Meyer DDS,Consumer,34,13,15064.64,High-Value Loyal
+CU-10650,Derrick Adams,Consumer,71,9,5341.16,At-Risk / Dormant
+CU-10651,Christopher Hill,Consumer,250,9,7924.61,At-Risk / Dormant
+CU-10652,Richard Ward,Corporate,44,8,4997.93,At-Risk / Dormant
+CU-10653,Michelle Simpson,Corporate,22,10,11521.28,High-Value Loyal
+CU-10654,Judith Taylor,Consumer,110,7,11645.64,At-Risk / Dormant
+CU-10655,James Skinner,Consumer,22,12,8952.63,High-Value Loyal
+CU-10656,Scott Alexander,Consumer,371,9,9236.39,At-Risk / Dormant
+CU-10657,Rodney Curtis,Consumer,12,14,5782.91,High-Value Loyal
+CU-10658,Elizabeth Morrison,Corporate,32,15,9024.41,High-Value Loyal
+CU-10659,Karen Thompson,Corporate,17,7,1681.8,At-Risk / Dormant
+CU-10660,Francis Navarro,Consumer,56,8,1867.14,At-Risk / Dormant
+CU-10661,Tracy Casey,Home Office,142,9,3434.03,At-Risk / Dormant
+CU-10662,Douglas Hartman,Corporate,1,14,11991.59,High-Value Loyal
+CU-10663,Timothy Gonzalez,Consumer,499,5,9031.95,At-Risk / Dormant
+CU-10664,Catherine Saunders MD,Consumer,253,6,7581.26,At-Risk / Dormant
+CU-10665,Terri Clark,Consumer,141,16,27278.98,High-Value Loyal
+CU-10666,Sandra Jones,Consumer,99,10,6859.67,At-Risk / Dormant
+CU-10667,Rebecca Chambers,Consumer,259,16,16715.88,High-Value Loyal
+CU-10668,Eric King,Consumer,30,11,4166.96,At-Risk / Dormant
+CU-10669,Jay Bennett,Consumer,17,19,22607.96,High-Value Loyal
+CU-10670,Kyle Aguilar,Consumer,5,17,15956.31,High-Value Loyal
+CU-10671,Tammy Kane,Home Office,15,9,5521.82,At-Risk / Dormant
+CU-10672,Andrew Schmitt,Consumer,11,15,22945.78,High-Value Loyal
+CU-10673,Robin Wheeler,Consumer,138,16,22936.73,High-Value Loyal
+CU-10674,Ashley Wright,Consumer,227,7,3775.19,At-Risk / Dormant
+CU-10675,Carol Salazar,Home Office,172,5,3631.19,At-Risk / Dormant
+CU-10676,Maria Lucas,Consumer,8,7,2622.75,At-Risk / Dormant
+CU-10677,Erin Hogan,Consumer,23,16,14892.71,High-Value Loyal
+CU-10678,Brett Walker,Home Office,26,10,9702.25,High-Value Loyal
+CU-10679,Kristin Watts,Home Office,76,18,18797.73,High-Value Loyal
+CU-10680,James Ford,Corporate,103,15,10331.06,High-Value Loyal
+CU-10681,Melissa Hernandez,Consumer,106,13,19021.71,High-Value Loyal
+CU-10682,Mrs. Elizabeth Knapp MD,Consumer,192,10,1463.55,At-Risk / Dormant
+CU-10683,Monica Bailey,Corporate,35,8,10711.0,At-Risk / Dormant
+CU-10684,Richard Boyd,Home Office,29,10,14322.42,High-Value Loyal
+CU-10685,Brent Bowen,Corporate,240,15,18428.17,High-Value Loyal
+CU-10686,Austin Williams,Corporate,140,14,21215.39,High-Value Loyal
+CU-10687,Alison Cooper,Consumer,20,14,28928.85,High-Value Loyal
+CU-10688,Robert Spears,Corporate,84,13,26283.62,High-Value Loyal
+CU-10689,Kelli Arnold,Consumer,35,10,4549.3,At-Risk / Dormant
+CU-10690,Jeffery Murray,Consumer,23,8,6464.06,At-Risk / Dormant
+CU-10691,Lori Lopez,Consumer,1,13,16000.43,High-Value Loyal
+CU-10692,Jennifer Mclaughlin,Consumer,50,15,22751.85,High-Value Loyal
+CU-10693,Joanna Jordan,Consumer,29,13,7493.46,High-Value Loyal
+CU-10694,Daniel Ramirez,Consumer,52,15,12144.6,High-Value Loyal
+CU-10695,Rebecca Ray,Corporate,154,11,9682.88,At-Risk / Dormant
+CU-10696,Kimberly Diaz,Consumer,29,16,16847.43,High-Value Loyal
+CU-10697,Brian Lambert,Corporate,56,11,7494.92,At-Risk / Dormant
+CU-10698,Vincent Edwards MD,Consumer,102,18,18066.36,High-Value Loyal
+CU-10699,Brian Bell,Consumer,188,9,6678.81,At-Risk / Dormant
+CU-10700,Christopher Nunez,Consumer,17,11,20471.13,High-Value Loyal
+CU-10701,Tamara Lawrence,Consumer,14,16,16314.65,High-Value Loyal
+CU-10702,Emily Allen,Consumer,14,16,8888.07,High-Value Loyal
+CU-10703,James Thomas,Consumer,210,10,6050.14,At-Risk / Dormant
+CU-10704,Kyle Andrews,Consumer,170,15,19631.05,High-Value Loyal
+CU-10705,John Medina,Home Office,21,16,18012.96,High-Value Loyal
+CU-10706,Tara Thompson,Consumer,111,13,9576.54,High-Value Loyal
+CU-10707,Dylan Lopez,Corporate,2,16,19083.62,High-Value Loyal
+CU-10708,Lisa Glenn,Consumer,398,10,9106.25,At-Risk / Dormant
+CU-10709,Kari Lee,Corporate,221,9,4588.14,At-Risk / Dormant
+CU-10710,Justin Delgado,Corporate,165,15,9329.61,High-Value Loyal
+CU-10711,John Mckinney,Corporate,88,19,27039.22,High-Value Loyal
+CU-10712,Christopher Cunningham,Consumer,202,13,14693.49,High-Value Loyal
+CU-10713,Connie Johnson,Consumer,54,15,17833.64,High-Value Loyal
+CU-10714,Dylan Norman,Consumer,13,15,30671.7,High-Value Loyal
+CU-10715,Patricia Simpson,Home Office,34,14,6276.87,High-Value Loyal
+CU-10716,Laura Adams,Corporate,4,9,7697.77,At-Risk / Dormant
+CU-10717,Wendy Weaver,Home Office,10,19,11579.69,High-Value Loyal
+CU-10718,Olivia Alexander,Consumer,38,12,13348.12,High-Value Loyal
+CU-10719,Jeffery Fitzgerald,Corporate,36,19,8698.56,High-Value Loyal
+CU-10720,Danielle Golden,Home Office,23,9,17128.99,High-Value Loyal
+CU-10721,Dennis Atkins,Consumer,119,11,4299.23,At-Risk / Dormant
+CU-10722,Sean Wilson,Consumer,106,6,7056.34,At-Risk / Dormant
+CU-10723,Christine Rojas,Corporate,246,11,3824.55,At-Risk / Dormant
+CU-10724,Shannon Bishop,Corporate,18,14,11254.81,High-Value Loyal
+CU-10725,Luis Glover,Corporate,44,15,14133.21,High-Value Loyal
+CU-10726,Renee Hudson,Consumer,37,10,19501.97,High-Value Loyal
+CU-10727,Linda Jackson,Corporate,28,14,17082.39,High-Value Loyal
+CU-10728,Eileen Armstrong,Consumer,232,7,8417.79,At-Risk / Dormant
+CU-10729,Kayla Mccullough,Consumer,40,8,2886.37,At-Risk / Dormant
+CU-10730,Brandy Brady,Consumer,14,13,5441.1,High-Value Loyal
+CU-10731,Anthony Ramirez,Corporate,159,15,17496.66,High-Value Loyal
+CU-10732,Meredith Anderson,Corporate,52,13,20559.49,High-Value Loyal
+CU-10733,Frank Wright,Consumer,50,13,4616.18,At-Risk / Dormant
+CU-10734,Jenna Thomas,Consumer,31,11,5743.91,At-Risk / Dormant
+CU-10735,Lori Brooks,Home Office,54,12,6200.8,At-Risk / Dormant
+CU-10736,Robert Mack,Consumer,68,14,45504.94,High-Value Loyal
+CU-10737,Paul Neal,Corporate,4,10,9860.0,High-Value Loyal
+CU-10738,Jordan Freeman,Consumer,248,10,17082.4,At-Risk / Dormant
+CU-10739,Sheila Boone,Consumer,41,15,20115.52,High-Value Loyal
+CU-10740,William Reid,Consumer,57,4,905.9,At-Risk / Dormant
+CU-10741,Sarah Flynn,Consumer,56,19,21308.96,High-Value Loyal
+CU-10742,Walter Summers,Corporate,32,9,6852.27,At-Risk / Dormant
+CU-10743,Frank Campbell MD,Consumer,75,7,7454.78,At-Risk / Dormant
+CU-10744,Samuel Kramer,Consumer,54,10,4137.39,At-Risk / Dormant
+CU-10745,Pamela Williams,Home Office,7,18,13141.26,High-Value Loyal
+CU-10746,Sara Smith,Consumer,73,11,15887.66,High-Value Loyal
+CU-10747,Brooke Bryant,Consumer,72,10,15401.86,High-Value Loyal
+CU-10748,Jessica Forbes DVM,Home Office,33,15,9783.69,High-Value Loyal
+CU-10749,Elizabeth Baxter,Corporate,181,12,9058.71,At-Risk / Dormant
+CU-10750,Anna Ward,Consumer,113,8,9443.81,At-Risk / Dormant
+CU-10751,Matthew Banks,Home Office,246,10,14303.71,At-Risk / Dormant
+CU-10752,Mario Barber,Corporate,66,17,18821.99,High-Value Loyal
+CU-10753,Jessica Davis,Consumer,87,12,14669.48,High-Value Loyal
+CU-10754,Daniel Miller,Consumer,195,9,7405.46,At-Risk / Dormant
+CU-10755,Kelly Wallace,Corporate,46,10,2515.11,At-Risk / Dormant
+CU-10756,Greg Martinez,Corporate,56,17,22344.21,High-Value Loyal
+CU-10757,Melissa Woods,Consumer,38,12,18842.36,High-Value Loyal
+CU-10758,Brandon Shaffer,Home Office,46,9,18143.69,High-Value Loyal
+CU-10759,Jacob Evans,Corporate,10,11,21223.7,High-Value Loyal
+CU-10760,Robert Baxter,Consumer,262,9,4907.36,At-Risk / Dormant
+CU-10761,Megan Jones,Consumer,115,12,10163.99,High-Value Loyal
+CU-10762,Lisa Martin,Consumer,257,10,7521.24,At-Risk / Dormant
+CU-10763,Daniel Goodman,Corporate,56,5,5898.1,At-Risk / Dormant
+CU-10764,Lisa Ramos,Consumer,190,15,18457.97,High-Value Loyal
+CU-10765,Steven Taylor,Corporate,20,16,27196.23,High-Value Loyal
+CU-10766,Nicholas Bell,Corporate,363,7,7580.3,At-Risk / Dormant
+CU-10767,Richard Wright,Home Office,24,15,16212.8,High-Value Loyal
+CU-10768,Danielle Burke,Consumer,3,14,27729.5,High-Value Loyal
+CU-10769,Dominique Pugh,Corporate,105,10,14536.04,High-Value Loyal
+CU-10770,Ryan Liu,Consumer,41,15,6163.0,High-Value Loyal
+CU-10771,Lawrence Lopez,Corporate,44,11,2414.48,At-Risk / Dormant
+CU-10772,Matthew Bowers,Consumer,33,9,14600.52,High-Value Loyal
+CU-10773,Cynthia Cruz,Consumer,65,21,16245.16,High-Value Loyal
+CU-10774,Mark Jones,Corporate,107,12,9393.7,High-Value Loyal
+CU-10775,Alexandria Ward,Consumer,78,5,8373.58,At-Risk / Dormant
+CU-10776,James Combs,Consumer,62,17,14379.05,High-Value Loyal
+CU-10777,Joshua Thompson,Corporate,89,9,6562.61,At-Risk / Dormant
+CU-10778,William Jones,Corporate,3,12,16009.09,High-Value Loyal
+CU-10779,Alexis Lewis,Corporate,7,10,18748.95,High-Value Loyal
+CU-10780,Tiffany Sanders,Corporate,270,15,15330.18,High-Value Loyal
+CU-10781,Micheal Wang,Consumer,202,10,11056.28,At-Risk / Dormant
+CU-10782,James Davidson,Consumer,161,14,15358.78,High-Value Loyal
+CU-10783,Brittany Miller,Consumer,76,10,21660.87,High-Value Loyal
+CU-10784,Thomas Mccann,Consumer,360,11,8058.69,At-Risk / Dormant
+CU-10785,Gabriel Willis,Home Office,564,10,19649.11,At-Risk / Dormant
+CU-10786,Marie Day,Corporate,3,15,7308.38,High-Value Loyal
+CU-10787,Jeffrey Ashley,Consumer,148,9,13735.81,At-Risk / Dormant
+CU-10788,David Middleton,Consumer,9,16,9412.15,High-Value Loyal
+CU-10789,Logan Brown,Home Office,29,10,10532.41,High-Value Loyal
+CU-10790,Mary Thompson,Consumer,12,13,19552.31,High-Value Loyal
+CU-10791,Chad Smith,Corporate,232,7,5043.19,At-Risk / Dormant
+CU-10792,Gregory Holmes PhD,Consumer,82,12,15998.16,High-Value Loyal
+CU-10793,Jacob Brady,Corporate,142,7,4954.76,At-Risk / Dormant
+CU-10794,Morgan Wilson,Consumer,206,11,14068.48,High-Value Loyal
+CU-10795,Frances Patterson,Home Office,39,16,10521.9,High-Value Loyal
+CU-10796,Deborah Proctor,Home Office,38,12,8510.19,High-Value Loyal
+CU-10797,Kathleen Dixon,Corporate,169,9,4618.48,At-Risk / Dormant
+CU-10798,Scott Jackson,Corporate,97,13,4627.47,At-Risk / Dormant
+CU-10799,Raymond Shannon,Home Office,56,8,5789.75,At-Risk / Dormant

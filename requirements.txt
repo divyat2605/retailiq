@@ -1,0 +1,21 @@
+# RetailIQ — Python dependencies
+# ETL / DB
+pandas==3.0.2
+numpy==2.4.4
+SQLAlchemy==2.0.51
+psycopg2-binary==2.9.12
+
+# Notebooks / EDA
+jupyterlab==4.6.2
+nbconvert==7.17.1
+jupytext==1.19.5
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# ML & Forecasting
+scikit-learn==1.8.0
+statsmodels==0.14.6
+prophet==1.3.0
+
+# Synthetic data generation (dev/demo only)
+Faker==40.36.0
