@@ -1,0 +1,127 @@
+<svg viewBox="0 0 1200 620" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="pgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E7EB8"/>
+      <stop offset="100%" stop-color="#2C5F8E"/>
+    </linearGradient>
+    <linearGradient id="awsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFA733"/>
+      <stop offset="100%" stop-color="#E8890C"/>
+    </linearGradient>
+    <linearGradient id="biGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5D33D"/>
+      <stop offset="100%" stop-color="#E0B400"/>
+    </linearGradient>
+    <linearGradient id="csvGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CA3B5"/>
+      <stop offset="100%" stop-color="#5F7A8E"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4A5568"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#FAFBFC"/>
+
+  <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1A202C">RetailIQ — Data &amp; ML Pipeline</text>
+  <text x="600" y="66" text-anchor="middle" font-size="14" fill="#718096">Raw CSV → Warehouse → Cloud ML → Executive Dashboard</text>
+
+  <!-- Stage 1: CSV -->
+  <g>
+    <rect x="30" y="150" width="170" height="130" rx="14" fill="url(#csvGrad)"/>
+    <text x="115" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Superstore CSV</text>
+    <text x="115" y="216" text-anchor="middle" font-size="11.5" fill="#EDF2F7">Kaggle, public</text>
+    <text x="115" y="236" text-anchor="middle" font-size="11.5" fill="#EDF2F7">~10k order rows</text>
+    <text x="115" y="256" text-anchor="middle" font-size="11.5" fill="#EDF2F7">2014–2017</text>
+  </g>
+  <text x="230" y="205" font-size="11" fill="#4A5568">python</text>
+  <text x="230" y="219" font-size="11" fill="#4A5568">etl/etl.py</text>
+  <line x1="200" y1="215" x2="278" y2="215" stroke="#4A5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2: Postgres Star Schema -->
+  <g>
+    <rect x="280" y="100" width="320" height="290" rx="14" fill="url(#pgGrad)"/>
+    <text x="440" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">PostgreSQL — Star Schema</text>
+    <text x="440" y="150" text-anchor="middle" font-size="11" fill="#DCE9F5">Docker container</text>
+
+    <rect x="305" y="170" width="90" height="34" rx="6" fill="#ffffff" fill-opacity="0.15" stroke="#fff" stroke-opacity="0.4"/>
+    <text x="350" y="191" text-anchor="middle" font-size="10.5" fill="#fff">dim_customer</text>
+
+    <rect x="405" y="170" width="90" height="34" rx="6" fill="#ffffff" fill-opacity="0.15" stroke="#fff" stroke-opacity="0.4"/>
+    <text x="450" y="191" text-anchor="middle" font-size="10.5" fill="#fff">dim_product</text>
+
+    <rect x="505" y="170" width="75" height="34" rx="6" fill="#ffffff" fill-opacity="0.15" stroke="#fff" stroke-opacity="0.4"/>
+    <text x="542" y="191" text-anchor="middle" font-size="10.5" fill="#fff">dim_region</text>
+
+    <line x1="350" y1="204" x2="440" y2="248" stroke="#fff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <line x1="450" y1="204" x2="440" y2="248" stroke="#fff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <line x1="542" y1="204" x2="440" y2="248" stroke="#fff" stroke-opacity="0.6" stroke-width="1.5"/>
+
+    <rect x="355" y="248" width="170" height="42" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+    <text x="440" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2C5F8E">fact_sales</text>
+
+    <line x1="440" y1="290" x2="440" y2="326" stroke="#fff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="370" y="326" width="140" height="32" rx="6" fill="#ffffff" fill-opacity="0.15" stroke="#fff" stroke-opacity="0.4"/>
+    <text x="440" y="346" text-anchor="middle" font-size="10.5" fill="#fff">dim_date (order + ship)</text>
+  </g>
+  <text x="605" y="200" font-size="11" fill="#4A5568">read</text>
+  <text x="605" y="214" font-size="11" fill="#4A5568">psycopg2</text>
+  <line x1="600" y1="210" x2="678" y2="210" stroke="#4A5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="605" y="270" font-size="11" fill="#4A5568" text-anchor="start">write results back</text>
+  <line x1="678" y1="290" x2="600" y2="290" stroke="#4A5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3: SageMaker -->
+  <g>
+    <rect x="680" y="130" width="230" height="230" rx="14" fill="url(#awsGrad)"/>
+    <text x="795" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">AWS SageMaker</text>
+    <text x="795" y="180" text-anchor="middle" font-size="11" fill="#FFEEDA">Notebook instance</text>
+
+    <rect x="705" y="196" width="180" height="30" rx="6" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="795" y="216" text-anchor="middle" font-size="11" fill="#fff">1. EDA — trends, category mix</text>
+
+    <rect x="705" y="234" width="180" height="30" rx="6" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="795" y="254" text-anchor="middle" font-size="11" fill="#fff">2. RFM Segmentation — KMeans</text>
+
+    <rect x="705" y="272" width="180" height="30" rx="6" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="795" y="292" text-anchor="middle" font-size="11" fill="#fff">3. Forecasting — Prophet</text>
+
+    <text x="795" y="335" text-anchor="middle" font-size="10" fill="#FFEEDA">→ customer_segments</text>
+    <text x="795" y="349" text-anchor="middle" font-size="10" fill="#FFEEDA">→ forecast_results</text>
+  </g>
+  <text x="915" y="200" font-size="11" fill="#4A5568">import</text>
+  <text x="915" y="214" font-size="11" fill="#4A5568">ODBC / Npgsql</text>
+  <line x1="910" y1="245" x2="988" y2="245" stroke="#4A5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4: Power BI -->
+  <g>
+    <rect x="990" y="130" width="180" height="230" rx="14" fill="url(#biGrad)"/>
+    <text x="1080" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#463500">Power BI</text>
+    <text x="1080" y="180" text-anchor="middle" font-size="11" fill="#5C4700">Desktop dashboard</text>
+
+    <rect x="1010" y="196" width="140" height="30" rx="6" fill="#ffffff" fill-opacity="0.35"/>
+    <text x="1080" y="216" text-anchor="middle" font-size="10.5" fill="#463500">Executive Summary</text>
+
+    <rect x="1010" y="234" width="140" height="30" rx="6" fill="#ffffff" fill-opacity="0.35"/>
+    <text x="1080" y="254" text-anchor="middle" font-size="10.5" fill="#463500">Regional &amp; Category</text>
+
+    <rect x="1010" y="272" width="140" height="30" rx="6" fill="#ffffff" fill-opacity="0.35"/>
+    <text x="1080" y="292" text-anchor="middle" font-size="10.5" fill="#463500">Customer Segments</text>
+
+    <rect x="1010" y="310" width="140" height="30" rx="6" fill="#ffffff" fill-opacity="0.35"/>
+    <text x="1080" y="330" text-anchor="middle" font-size="10.5" fill="#463500">Forecast vs Actual</text>
+  </g>
+
+  <!-- Environment legend -->
+  <g font-size="11.5" fill="#718096">
+    <rect x="30" y="440" width="14" height="14" rx="3" fill="#5F7A8E"/>
+    <text x="52" y="451">Local file</text>
+    <rect x="150" y="440" width="14" height="14" rx="3" fill="#2C5F8E"/>
+    <text x="172" y="451">Local — Docker</text>
+    <rect x="300" y="440" width="14" height="14" rx="3" fill="#E8890C"/>
+    <text x="322" y="451">Cloud — AWS free tier</text>
+    <rect x="470" y="440" width="14" height="14" rx="3" fill="#E0B400"/>
+    <text x="492" y="451">Local — Desktop app</text>
+  </g>
+
+  <text x="600" y="500" text-anchor="middle" font-size="12" fill="#A0AEC0">Each stage writes its output back to Postgres — every stage can be re-run, inspected, or swapped independently.</text>
+</svg>
